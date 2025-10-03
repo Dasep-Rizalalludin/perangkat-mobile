@@ -29,7 +29,7 @@ const styles = StyleSheet.create({
   },
   overlay: {
     padding: 20,
-    backgroundColor: "rgba(0,0,0,0.3)", // supaya teks tetap jelas
+    backgroundColor: "rgba(0,0,0,0.3)",
   },
   title: {
     fontSize: 28,
